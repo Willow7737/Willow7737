@@ -12,9 +12,9 @@
 
 ### Currently
 
-* [Kyron](https://github.com/KyronLabs/kyron.com): an amalgamation of all the best features from the major social media platforms, in Typescript.
+* [Kyron](https://github.com/KyronLabs/kyron): an amalgamation of all the best features from the major social media platforms, in Typescript.
 
-* [Omnia Protocol](https://github.com/Willow7737/omnia-protocol.com): a DAG-based Byzantine fault tolerant consensus system, written in Rust.
+* [Omnia Protocol](https://github.com/Willow7737/omnia-protocol): a DAG-based Byzantine fault tolerant consensus system, written in Rust.
 
 * Other Android and web products under Spidroid, in Kotlin and TypeScript.
 
