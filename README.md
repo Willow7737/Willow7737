@@ -36,11 +36,11 @@
 
 <!-- STATS:START -->
 <p align="center">
-  <img alt="Weaver's GitHub stats: 20 stars, 2495 commits, 707 PRs, 84 issues, rank A-" src="https://raw.githubusercontent.com/Willow7737/Willow7737/main/assets/stats.2249d819.svg" width="480"/>
+  <img alt="Weaver's GitHub stats: 20 stars, 2504 commits, 711 PRs, 84 issues, rank A-" src="https://raw.githubusercontent.com/Willow7737/Willow7737/main/assets/stats.bad3dc3c.svg" width="480"/>
 </p>
 
 <p align="center">
-  <img alt="Streaks: 3319 contributions in the past year, current streak 211 days, longest 211 days" src="https://raw.githubusercontent.com/Willow7737/Willow7737/main/assets/streak.de80df99.svg" width="480"/>
+  <img alt="Streaks: 3332 contributions in the past year, current streak 212 days, longest 212 days" src="https://raw.githubusercontent.com/Willow7737/Willow7737/main/assets/streak.880a4331.svg" width="480"/>
 </p>
 
 <p align="center">
